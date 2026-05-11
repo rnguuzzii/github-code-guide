@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub 代码导读",
+  "description": "GitHub 仓库导读插件：识别架构、技术栈、运行方式、阅读路径、风险点并支持 Markdown 导出。",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "GitHub 代码导读",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://api.github.com/*",
+    "https://api.deepseek.com/*",
+    "https://api.openai.com/*",
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python local runner
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runner output
+github-runner-projects/
+local-runner/logs/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Packages
+*.zip
+*.crx
+dist/
+build/

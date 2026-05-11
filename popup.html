@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub Code Guide</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <img src="assets/icon.svg" alt="" width="34" height="34">
+      <div>
+        <h1 id="popupTitle">代码导读</h1>
+        <p id="status">正在检查当前页面...</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <strong id="repoName">未识别到仓库</strong>
+      <span id="repoHint">打开 GitHub 仓库页面后即可生成导读。</span>
+    </section>
+
+    <div class="actions">
+      <button id="openPanel" class="primary" type="button">打开导读</button>
+      <button id="refreshPanel" type="button">刷新</button>
+      <button id="options" type="button">设置</button>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
